@@ -497,3 +497,22 @@ a.contact:hover { color: var(--pass); }
 .jira-comment.mock .who { display: flex; align-items: center; gap: 14px; }
 .mock-tag { font-family: var(--mono); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); border: 1.5px dashed var(--ink-2); border-radius: 6px; padding: 2px 8px; }
 .jira-comment.mock .mc-row { line-height: 1.6; }
+
+/* v4 · slide 10: a clear header over the questions and over the scores */
+.q5 .col-head { font-family: var(--mono); font-size: 17px; font-weight: 700; color: var(--ai); text-transform: uppercase; letter-spacing: .06em; align-self: end; }
+.q5 .scale-wrap { display: flex; flex-direction: column; gap: 6px; align-self: end; }
+.q5 .scale-wrap .col-head { text-align: center; }
+.q5 .scale-head i { font-size: 16px; color: var(--ink); }
+
+/* v4 · slide 11: tidy alignment */
+.verdict-stage.v2 > .col:first-child { align-items: center; }
+.legend.stack { flex-direction: column; align-items: flex-start; gap: 6px; width: 170px; }
+.legend.stack .cap { margin-left: 30px; line-height: 1.3; }
+.verdict-stage.v2 .scores { align-items: center; }
+.scores .sum { flex-direction: row; align-items: baseline; position: relative; margin: 0 6px 0 14px; }
+.scores .sum em { position: absolute; left: 0; right: 0; bottom: -22px; text-align: center; font-style: normal; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.verdict-stage.v2 .bigarrow.down { transform: none; font-size: 44px; margin-left: 70px; line-height: 1; }
+/* slide 11 (v4b): label above, boxes + total + bubble in one row */
+.verdict-stage.v2 > .col.model-col { flex-direction: column; align-items: flex-start; gap: 14px; }
+.model-row { display: flex; align-items: center; gap: 34px; }
+.verdict-stage.v2 .bigarrow.down { margin-left: 30px; }

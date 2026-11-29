@@ -273,7 +273,7 @@
 <section data-rail="score">
   <div class="kicker">Checkpoint 1 · is it ready to plan? · 5 questions · 0–2 each · out of 10</div>
   <div class="q5" style="margin-top:20px">
-    <span></span><span></span><span class="scale-head fragment rise" data-fragment-index="1"><i>missing</i><i>partly</i><i>clear</i></span>
+    <span></span><span class="col-head fragment rise" data-fragment-index="1">the agent asks…</span><span class="scale-wrap fragment rise" data-fragment-index="1"><span class="col-head">…and scores each one</span><span class="scale-head"><i>missing</i><i>partly</i><i>clear</i></span></span>
     <span class="num fragment rise" data-fragment-index="1">01</span><span class="q fragment rise" data-fragment-index="1"><b>What</b> is actually needed?</span><span class="scale fragment rise" data-fragment-index="1"><i>0</i><i>1</i><i>2</i></span>
     <span class="num fragment rise" data-fragment-index="2">02</span><span class="q fragment rise" data-fragment-index="2"><b>Why</b> — real evidence? customer, deal, clear strategy</span><span class="scale fragment rise" data-fragment-index="2"><i>0</i><i>1</i><i>2</i></span>
     <span class="num fragment rise" data-fragment-index="3">03</span><span class="q fragment rise" data-fragment-index="3">Leaves the <b>how</b> to engineering?</span><span class="scale fragment rise" data-fragment-index="3"><i>0</i><i>1</i><i>2</i></span>
@@ -283,7 +283,7 @@
   <p class="hand fragment rise" data-fragment-index="6" style="font-size:40px;margin-top:22px">= the questions a good tech lead asks in their head</p>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 0:50 · ends 6:00 · 6 clicks · the rubric. Keep everyone busy by having them score their own ticket.</p>
-    <p>Checkpoint one. An agent reads every new request and scores it on five questions. Zero means missing, one means partly there, two means clear. So every request gets a score out of ten.</p>
+    <p>Checkpoint one. An agent reads every new request, asks it five questions, and scores each answer. <i style="color:#888">(point at the boxes)</i> Zero means it's missing, one means it's partly there, two means it's clear. Five questions, two points each: a score out of ten.</p>
     <p>Do this with me: think of the last ticket you picked up. <b style="color:#E08A00">‖</b> Score it in your head as we go.</p>
     <p><b style="color:#149A5B">▶</b> What is actually needed? <b style="color:#149A5B">▶</b> <b>Why?</b> Is there real evidence: a customer, a deal, a clear strategy? <b style="color:#149A5B">▶</b> Does it leave the <b>how</b> to engineering? <b style="color:#149A5B">▶</b> Is it a real need, or a chore in disguise? <b style="color:#149A5B">▶</b> And is it the right size: one feature, not three?</p>
     <p><b style="color:#149A5B">▶</b> Nothing magic. These are the questions a good tech lead asks in their head. We just wrote them down. <b style="color:#E08A00">‖</b> So… how did your ticket do?</p>
@@ -296,19 +296,21 @@
 <section data-rail="score">
   <div class="kicker">The most important design choice</div>
   <div class="verdict-stage v2">
-    <div class="col">
-      <div class="legend"><span><i class="sw-ai"></i> the model</span><span class="cap">5 scores · 0–2 each</span></div>
-      <div class="scores">
-        <div class="score">2<label>WHAT</label></div>
-        <div class="score">2<label>WHY</label></div>
-        <div class="score">2<label>HOW</label></div>
-        <div class="score">2<label>NEED</label></div>
-        <div class="score">1<label>SIZE</label></div>
-        <div class="sum">= 9<small>/ 10</small></div>
+    <div class="col model-col">
+      <div class="legend"><span><i class="sw-ai"></i> the model gives 5 scores · 0–2 each</span></div>
+      <div class="model-row">
+        <div class="scores">
+          <div class="score">2<label>WHAT</label></div>
+          <div class="score">2<label>WHY</label></div>
+          <div class="score">2<label>HOW</label></div>
+          <div class="score">2<label>NEED</label></div>
+          <div class="score">1<label>SIZE</label></div>
+          <div class="sum">= 9<small>/10</small><em>total</em></div>
+        </div>
+        <div class="ai-bubble" style="font-size:18px">"here are five numbers"</div>
       </div>
-      <div class="ai-bubble" style="font-size:18px">"here are five numbers"</div>
     </div>
-    <div class="bigarrow fragment rise" data-fragment-index="1">→</div>
+    <div class="bigarrow down fragment rise" data-fragment-index="1">↓</div>
     <div class="col fragment rise" data-fragment-index="1">
       <div class="legend"><span><i class="sw-code"></i> code</span></div>
       <div class="code-block">
@@ -696,7 +698,8 @@
     <div style="text-align:left;font-size:26px;line-height:1.6">
       <b>Dipanshu Gupta</b><br>
       <a class="mono contact" href="https://www.linkedin.com/in/dipanshug124" target="_blank" rel="noopener">linkedin.com/in/dipanshug124</a><br>
-      <a class="mono contact" href="https://x.com/dipanshug124" target="_blank" rel="noopener">x.com/dipanshug124</a>
+      <a class="mono contact" href="https://x.com/dipanshug124" target="_blank" rel="noopener">x.com/dipanshug124</a><br>
+      <a class="mono contact" href="https://github.com/dpanshug" target="_blank" rel="noopener">github.com/dpanshug</a>
     </div>
   </div>
   <aside class="notes">
