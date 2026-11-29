@@ -229,7 +229,7 @@
   </div>
   <p class="fragment rise muted" data-fragment-index="4" style="text-align:center;margin-top:70px;font-size:26px">well over a thousand requests through it so far</p>
   <aside class="notes">
-    <p style="color:#888;font-size:.85em">⏱ 0:40 · ends 4:25 · 4 clicks · give them a map they could redraw from memory. Everything after this zooms into one box.</p>
+    <p style="color:#888;font-size:.85em">⏱ 0:40 · ends 4:25 · 4 clicks · give them a map they could redraw from memory. Everything after this zooms into one box, starting with checkpoint one.</p>
     <p>Here's the whole idea in one picture. We pointed agents at that loop. Not to build faster. To <b>check before anyone builds</b>.</p>
     <p><b style="color:#149A5B">▶</b> Checkpoint one asks: is this request ready to plan? <b style="color:#149A5B">▶</b> Checkpoint two asks: can we build it, and how? <b style="color:#149A5B">▶</b> And at the end, a human still makes the call.</p>
     <p>Checkpoint one gives a <b>score</b>. Checkpoint two gives a <b>review</b>. And what comes out is a <b>spec</b>. That's the title of the talk.</p>
@@ -238,38 +238,7 @@
   </aside>
 </section>
 
-<!-- 9 · Where it runs, when it runs -->
-<section data-auto-animate>
-  <div class="kicker">Where it runs · when it runs</div>
-  <div class="row" style="justify-content:center;gap:28px;margin-top:40px;position:relative">
-    <div class="node tool">TICKET TRACKER<small>requests</small><em>Jira · Linear<br>GitHub Issues</em></div>
-    <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go"></span></div>
-    <div class="ci-box" data-id="ci">
-      <div class="lbl">CI · on a schedule</div>
-      <div class="sandbox fragment rise">🔒 sandbox<br>AI agents run here</div>
-      <em class="eg">GitLab CI · GitHub Actions · Jenkins</em>
-    </div>
-    <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go" style="animation-delay:1.6s"></span></div>
-    <div class="node tool">TICKET TRACKER<small>labels + comments</small><em>same ticket,<br>same place</em></div>
-  </div>
-  <div class="sched fragment rise">
-    <div>Checkpoint 1 · <b>twice a day</b></div>
-    <div>Checkpoint 2 · <b>every 6 hours</b></div>
-  </div>
-  <p class="fragment rise muted" style="text-align:center;margin-top:36px;font-size:24px">Nobody changes how they work. Feedback lands on the ticket, usually the same day.</p>
-  <aside class="notes">
-    <p style="color:#888;font-size:.85em">⏱ 0:45 · ends 5:10 · 3 clicks · make it concrete and boring, in a good way: nothing new for anyone to adopt.</p>
-    <p>So where does it run? Nowhere new. Requests live in the ticket tracker, like they always did. For us that's Jira, but it could be Linear or GitHub Issues. On a schedule, a CI job wakes up and pulls the new ones. <b style="color:#149A5B">▶</b> It starts AI agents inside a locked sandbox. When they finish, the sandbox closes, and the results go back on the ticket: a label and a comment.</p>
-    <p><b style="color:#149A5B">▶</b> Checkpoint one runs twice a day. Checkpoint two, every six hours.</p>
-    <p><b style="color:#149A5B">▶</b> And nobody had to change how they work. You file a ticket like always, and the feedback shows up right there on it, usually the same day.</p>
-  </aside>
-</section>
-
-<!-- ============================================================
-     ACT 4 · CHECKPOINT 1 — SCORE
-     ============================================================ -->
-
-<!-- 10 · Five questions -->
+<!-- 9 · Five questions -->
 <section data-rail="score">
   <div class="kicker">Checkpoint 1 · is it ready to plan? · 5 questions · 0–2 each · out of 10</div>
   <div class="q5" style="margin-top:20px">
@@ -283,8 +252,8 @@
   </div>
   <p class="hand fragment rise" data-fragment-index="6" style="font-size:40px;margin-top:22px">= the questions a good tech lead asks in their head</p>
   <aside class="notes">
-    <p style="color:#888;font-size:.85em">⏱ 0:50 · ends 6:00 · 6 clicks · the rubric. Keep everyone busy by having them score their own ticket.</p>
-    <p>Checkpoint one. An agent reads every new request, asks it five questions, and scores each answer. <i style="color:#888">(point at the boxes)</i> Zero means it's missing, one means it's partly there, two means it's clear. Five questions, two points each: a score out of ten.</p>
+    <p style="color:#888;font-size:.85em">⏱ 0:50 · ends 5:15 · 6 clicks · the rubric. Keep everyone busy by having them score their own ticket.</p>
+    <p>Let's start with checkpoint one. An agent reads every new request, asks it five questions, and scores each answer. <i style="color:#888">(point at the boxes)</i> Zero means it's missing, one means it's partly there, two means it's clear. Five questions, two points each: a score out of ten.</p>
     <p>Do this with me: think of the last ticket you picked up. <b style="color:#E08A00">‖</b> Score it in your head as we go.</p>
     <p><b style="color:#149A5B">▶</b> What is actually needed? <b style="color:#149A5B">▶</b> <b>Why?</b> Is there real evidence: a customer, a deal, a clear strategy? <b style="color:#149A5B">▶</b> Does it leave the <b>how</b> to engineering? <b style="color:#149A5B">▶</b> Is it a real need, or a chore in disguise? <b style="color:#149A5B">▶</b> And is it the right size: one feature, not three?</p>
     <p><b style="color:#149A5B">▶</b> Nothing magic. These are the questions a good tech lead asks in their head. We just wrote them down. <b style="color:#E08A00">‖</b> So… how did your ticket do?</p>
@@ -293,7 +262,7 @@
   </aside>
 </section>
 
-<!-- 11 · The model scores, code decides -->
+<!-- 10 · The model scores, code decides -->
 <section data-rail="score">
   <div class="kicker">The most important design choice</div>
   <div class="verdict-stage v2">
@@ -323,7 +292,7 @@
   <h2 class="fragment rise" data-fragment-index="2" style="margin-top:46px">The model scores. <span class="green">Code decides.</span></h2>
   <p class="fragment rise muted" data-fragment-index="3" style="font-size:26px">7 out of 10 · and <b class="amber">no zeros</b>. One zero → held, however good the rest is.</p>
   <aside class="notes">
-    <p style="color:#888;font-size:.85em">⏱ 0:45 · ends 6:45 · 3 clicks ★ · the most important idea in the talk. Slow down.</p>
+    <p style="color:#888;font-size:.85em">⏱ 0:45 · ends 6:00 · 3 clicks ★ · the most important idea in the talk. Slow down.</p>
     <p>And this is the most important design choice in the whole system. <b style="color:#E08A00">‖</b> The model gives five numbers. Here: two, two, two, two, one. Nine out of ten. That's <b>all</b> it does. It never says pass or fail.</p>
     <p><b style="color:#149A5B">▶</b> This one line of code does. Nine is at least seven, no zeros. Pass.</p>
     <p><b style="color:#149A5B">▶</b> The model scores. <b>Code decides.</b></p>
@@ -333,7 +302,7 @@
   </aside>
 </section>
 
-<!-- 12 · What actually gets rejected -->
+<!-- 11 · What actually gets rejected -->
 <section data-rail="score">
   <div class="kicker">Real request · sanitised</div>
   <div class="row" style="align-items:flex-start;gap:50px">
@@ -361,7 +330,7 @@
   </div>
   <div class="quote fragment rise" data-fragment-index="4" style="margin-top:34px">“The author must provide this evidence — it cannot be fabricated by automated revision.”</div>
   <aside class="notes">
-    <p style="color:#888;font-size:.85em">⏱ 1:20 · ends 8:05 · 4 clicks ★ · the biggest interaction. The room's wrong guess <i>is</i> the lesson.</p>
+    <p style="color:#888;font-size:.85em">⏱ 1:20 · ends 7:20 · 4 clicks ★ · the biggest interaction. The room's wrong guess <i>is</i> the lesson.</p>
     <p>Let's try it. This is a real request, cleaned up. Clear user story. Tightly scoped. Leaves the architecture open.</p>
     <p><b style="color:#149A5B">▶</b> Pass or fail? <b style="color:#E08A00">‖</b> Hands up if you'd <b>pass</b> it. <b style="color:#E08A00">‖‖</b> Keep them up… look around. <b style="color:#E08A00">‖</b></p>
     <p>Here's what the gate did. <b style="color:#149A5B">▶</b> <b>Held.</b> <b style="color:#E08A00">‖</b></p>
@@ -373,6 +342,38 @@
     <p style="color:#888;font-size:.85em"><b>Delivery:</b> raise your own hand to show them what to do. Really wait the full three seconds. After the quote, stand still and say nothing for a moment.</p>
   </aside>
 </section>
+
+<!-- 12 · Where it runs, when it runs -->
+<section data-rail="score">
+  <div class="kicker">Where it runs · when it runs</div>
+  <div class="row" style="justify-content:center;gap:28px;margin-top:40px;position:relative">
+    <div class="node tool">TICKET TRACKER<small>requests</small><em>Jira · Linear<br>GitHub Issues</em></div>
+    <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go"></span></div>
+    <div class="ci-box" data-id="ci">
+      <div class="lbl">CI · on a schedule</div>
+      <div class="sandbox fragment rise">🔒 sandbox<br>AI agents run here</div>
+      <em class="eg">GitLab CI · GitHub Actions · Jenkins</em>
+    </div>
+    <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go" style="animation-delay:1.6s"></span></div>
+    <div class="node tool">TICKET TRACKER<small>labels + comments</small><em>same ticket,<br>same place</em></div>
+  </div>
+  <div class="sched fragment rise">
+    <div>Checkpoint 1 · <b>twice a day</b></div>
+    <div>Checkpoint 2 · <b>every 6 hours</b></div>
+  </div>
+  <p class="fragment rise muted" style="text-align:center;margin-top:36px;font-size:24px">Nobody changes how they work. Feedback lands on the ticket, usually the same day.</p>
+  <aside class="notes">
+    <p style="color:#888;font-size:.85em">⏱ 0:45 · ends 8:05 · 3 clicks · zoom out before zooming in. Make it concrete and boring, in a good way: nothing new for anyone to adopt.</p>
+    <p>So where does all of this actually run? <b style="color:#E08A00">‖</b> Nowhere new. Requests live in the ticket tracker, like they always did. For us that's Jira, but it could be Linear or GitHub Issues. On a schedule, a CI job wakes up and pulls the new ones. <b style="color:#149A5B">▶</b> It starts AI agents inside a locked sandbox. When they finish, the sandbox closes, and the results go back on the ticket: a label and a comment.</p>
+    <p><b style="color:#149A5B">▶</b> Checkpoint one runs twice a day. Checkpoint two, every six hours.</p>
+    <p><b style="color:#149A5B">▶</b> And nobody had to change how they work. You file a ticket like always, and the feedback shows up right there on it, usually the same day.</p>
+    <p style="color:#888;font-size:.85em"><b>Delivery:</b> a change of gear after the reveal. Step back, slower voice: this is the calm "how" slide.</p>
+  </aside>
+</section>
+
+<!-- ============================================================
+     ACT 4 · CHECKPOINT 1 — SCORE
+     ============================================================ -->
 
 <!-- 13 · Behind the screen, checkpoint 1 -->
 <section data-rail="score">
@@ -400,7 +401,7 @@
   </div>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 1:15 · ends 9:20 · 6 clicks · satisfy the engineers. Give them one pattern to take home.</p>
-    <p>So what's actually running? This is checkpoint one, zoomed in. Solid black is plain code. Purple dashed is AI.</p>
+    <p>Now let's open that sandbox. This is checkpoint one, zoomed in. Solid black is plain code. Purple dashed is AI.</p>
     <p><b style="color:#149A5B">▶</b> First, a plain script pulls new requests out of the tracker into files. The AI never touches the tracker itself.</p>
     <p><b style="color:#149A5B">▶</b> Then one scorer per request, all in parallel. Locked down: read a file, write a score. That's it.</p>
     <p><b style="color:#149A5B">▶</b> A script turns those five numbers into pass or held.</p>
