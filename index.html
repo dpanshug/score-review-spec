@@ -145,7 +145,7 @@
     <div class="loop-step fragment rise" style="left:50%;top:91%">is it even possible?</div>
     <div class="loop-step fragment rise" style="left:8%;top:50%">turn it into a plan</div>
     <div class="queue fragment rise" data-loopfast>waiting<b data-count="12,47,130">130</b></div>
-    <div class="ticket small" data-id="ticket-hero" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)">
+    <div class="ticket small" data-id="ticket-hero" style="position:absolute;left:50%;top:50%;translate:-50% -50%">
       <div class="t-title">Make the AI better</div><span class="pill crit">CRITICAL</span>
     </div>
   </div>
@@ -242,7 +242,7 @@
 <section data-auto-animate>
   <div class="kicker">Where it runs · when it runs</div>
   <div class="row" style="justify-content:center;gap:28px;margin-top:40px;position:relative">
-    <div class="node tool">TICKET TRACKER<small>requests</small><em>Jira · Linear · GitHub Issues</em></div>
+    <div class="node tool">TICKET TRACKER<small>requests</small><em>Jira · Linear<br>GitHub Issues</em></div>
     <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go"></span></div>
     <div class="ci-box" data-id="ci">
       <div class="lbl">CI · on a schedule</div>
@@ -250,7 +250,7 @@
       <em class="eg">GitLab CI · GitHub Actions · Jenkins</em>
     </div>
     <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go" style="animation-delay:1.6s"></span></div>
-    <div class="node tool">TICKET TRACKER<small>labels + comments</small><em>same ticket, same place</em></div>
+    <div class="node tool">TICKET TRACKER<small>labels + comments</small><em>same ticket,<br>same place</em></div>
   </div>
   <div class="sched fragment rise">
     <div>Checkpoint 1 · <b>twice a day</b></div>
@@ -273,7 +273,8 @@
 <section data-rail="score">
   <div class="kicker">Checkpoint 1 · is it ready to plan? · 5 questions · 0–2 each · out of 10</div>
   <div class="q5" style="margin-top:20px">
-    <span></span><span class="col-head fragment rise" data-fragment-index="1">the agent asks…</span><span class="scale-wrap fragment rise" data-fragment-index="1"><span class="col-head">…and scores each one</span><span class="scale-head"><i>missing</i><i>partly</i><i>clear</i></span></span>
+    <span></span><span class="col-head fragment rise" data-fragment-index="1">the agent asks…</span><span class="col-head right fragment rise" data-fragment-index="1">…and scores each one</span>
+    <span></span><span></span><span class="scale-head fragment rise" data-fragment-index="1"><i>missing</i><i>partly</i><i>clear</i></span>
     <span class="num fragment rise" data-fragment-index="1">01</span><span class="q fragment rise" data-fragment-index="1"><b>What</b> is actually needed?</span><span class="scale fragment rise" data-fragment-index="1"><i>0</i><i>1</i><i>2</i></span>
     <span class="num fragment rise" data-fragment-index="2">02</span><span class="q fragment rise" data-fragment-index="2"><b>Why</b> — real evidence? customer, deal, clear strategy</span><span class="scale fragment rise" data-fragment-index="2"><i>0</i><i>1</i><i>2</i></span>
     <span class="num fragment rise" data-fragment-index="3">03</span><span class="q fragment rise" data-fragment-index="3">Leaves the <b>how</b> to engineering?</span><span class="scale fragment rise" data-fragment-index="3"><i>0</i><i>1</i><i>2</i></span>
@@ -346,7 +347,7 @@
       </ul>
       <div class="stamp held fragment" data-fragment-index="2">HELD</div>
     </div>
-    <div class="col" style="width:330px;align-items:center">
+    <div class="col" style="width:400px;align-items:center">
       <div class="poll fragment rise" data-fragment-index="1">pass or fail? ✋</div>
       <div class="scores fragment rise" data-fragment-index="2" style="gap:8px">
         <div class="score" style="width:54px;height:66px;font-size:30px">2</div>
@@ -394,7 +395,7 @@
       <span class="n fragment rise" data-fragment-index="3">3</span><span class="fragment rise" data-fragment-index="3">The 5 scores become PASS / HELD <span class="who code">CODE</span></span>
       <span class="n fragment rise" data-fragment-index="4">4</span><span class="fragment rise" data-fragment-index="4">Held? Up to 2 tries to improve it — never invents evidence <span class="who ai">AI</span></span>
       <span class="n fragment rise" data-fragment-index="5">5</span><span class="fragment rise" data-fragment-index="5">Too big? Proposes a split into smaller requests <span class="who ai">AI</span></span>
-      <span class="n fragment rise" data-fragment-index="6">6</span><span class="fragment rise" data-fragment-index="6">Sandbox closes → a script outside it writes label + comment to the ticket <span class="who code">CODE</span></span>
+      <span class="n fragment rise" data-fragment-index="6">6</span><span class="fragment rise" data-fragment-index="6">Sandbox closes → a script posts label + comment <span class="who code">CODE</span></span>
     </div>
   </div>
   <aside class="notes">
@@ -554,7 +555,7 @@
   <div class="stack" style="margin-top:30px">
     <span class="yours fragment rise" data-fragment-index="1">Your tracker</span><span class="to fragment rise" data-fragment-index="1">→</span><span class="fragment rise" data-fragment-index="1">a script exports tickets to plain files</span>
     <span class="yours fragment rise" data-fragment-index="2">Your rubric</span><span class="to fragment rise" data-fragment-index="2">→</span><span class="fragment rise" data-fragment-index="2">a markdown file · 5 questions · 0–2 each</span>
-    <span class="yours fragment rise" data-fragment-index="3">Your verdict</span><span class="to fragment rise" data-fragment-index="3">→</span><span class="fragment rise" data-fragment-index="3"><span class="code-block" style="font-size:20px;padding:6px 14px;box-shadow:3px 3px 0 var(--pass)">one line of code</span> &nbsp;not the model</span>
+    <span class="yours fragment rise" data-fragment-index="3">Your verdict</span><span class="to fragment rise" data-fragment-index="3">→</span><span class="fragment rise inline-mid" data-fragment-index="3"><span class="code-block" style="font-size:20px;padding:6px 14px;box-shadow:3px 3px 0 var(--pass)">one line of code</span> &nbsp;not the model</span>
     <span class="yours fragment rise" data-fragment-index="4">Your schedule</span><span class="to fragment rise" data-fragment-index="4">→</span><span class="fragment rise" data-fragment-index="4">a CI job running a coding agent in a sandbox</span>
     <span class="yours fragment rise" data-fragment-index="5">Your humans</span><span class="to fragment rise" data-fragment-index="5">→</span><span class="fragment rise" data-fragment-index="5">a label + a comment for anything held</span>
   </div>

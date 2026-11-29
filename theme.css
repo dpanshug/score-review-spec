@@ -516,3 +516,24 @@ a.contact:hover { color: var(--pass); }
 .verdict-stage.v2 > .col.model-col { flex-direction: column; align-items: flex-start; gap: 14px; }
 .model-row { display: flex; align-items: center; gap: 34px; }
 .verdict-stage.v2 .bigarrow.down { margin-left: 30px; }
+
+/* ==========================================================================
+   v5 · alignment pass
+   ========================================================================== */
+/* The rise animation ends with transform:none, which wiped out transform-based
+   centring/rotation. Use the individual translate/rotate properties instead. */
+.loop-step { transform: none; translate: -50% -50%; }
+.poll { transform: none; rotate: -4deg; }
+
+/* slide 9: both tracker boxes identical */
+.node.tool { min-height: 128px; display: flex; flex-direction: column; justify-content: center; }
+
+/* slide 10: header rows + footer aligned with the question text */
+.q5 .col-head.right { text-align: center; }
+.q5 .scale-head { margin-top: -8px; }
+
+/* slide 18: code pill vertically centred with "not the model" */
+.stack .inline-mid { display: inline-flex; align-items: center; gap: 4px; }
+
+/* slide 21: keep lesson 3 on one line */
+.lessons { font-size: 50px; }
