@@ -54,6 +54,10 @@
       <div class="clock fragment rise">☕ Shipped… sometime next sprint.</div>
     </div>
   </div>
+  <aside class="notes">
+    Think back a few years. You got a ticket, you figured it out, you wrote the code yourself, with a little help from the internet. The roadmap was quarterly. Your competitor shipped twice a year. It was slow. And honestly… (PAUSE) a bit relaxing.
+    — CLICK once for the coffee line.
+  </aside>
 </section>
 
 <!-- 2 · The promise -->
@@ -64,6 +68,10 @@
     <span class="line fragment rise" data-id="p2">Another AI reviews it.</span>
     <span class="line fragment rise green" data-id="p3">You're done for the day.</span>
   </div>
+  <aside class="notes">
+    Then AI arrived with a very good deal.
+    — CLICK each line. PAUSE on the last one. Let the room smile.
+  </aside>
 </section>
 
 <!-- 3 · The reality -->
@@ -83,6 +91,11 @@
     <div class="ai-bubble noicon fragment pop" data-fragment-index="4">You're absolutely right! I apologize for the confusion.</div>
     <div class="ai-bubble noicon fragment pop" data-fragment-index="5">You're absolutely right! I apologize for the confusion.</div>
   </div>
+  <aside class="notes">
+    Quick poll: hands up if AI gave you your evenings back. (WAIT 3s — a few hands, laughs.)
+    Right. [CLICK strike] We're working more, fixing more, shipping more. [CLICK]
+    And we picked up a new job on the side: managing a very fast, very confident colleague [CLICK CLICK CLICK the bubbles] who apologises beautifully… (PAUSE) and then does exactly the same thing again.
+  </aside>
 </section>
 
 <!-- 4 · The pace went up -->
@@ -104,6 +117,10 @@
       </div>
     </div>
   </div>
+  <aside class="notes">
+    And the world noticed. If code is cheap, every idea deserves a ticket. Customers ask for more. PMs promise more. And a competitor ships in a weekend what used to be your quarter.
+    — Plant the ticket. Don't explain it. It comes back at the end.
+  </aside>
 </section>
 
 <!-- 5 · Stuck in the loop -->
@@ -120,6 +137,9 @@
       <div class="t-title">Make the AI better</div><span class="pill crit">CRITICAL</span>
     </div>
   </div>
+  <aside class="notes">
+    So this is where a lot of us live now. [CLICK each step as you say it] Read the request. Figure out what they mean. Check it's possible. Turn it into a technical plan. [CLICK — queue appears, loop speeds up] And before you finish, three more have arrived.
+  </aside>
 </section>
 
 <!-- ============================================================
@@ -151,6 +171,11 @@
   </div>
   <div class="fragment" data-fragment-index="1" data-neck="move"></div>
   <p class="fragment rise" data-fragment-index="3" style="margin-top:34px;font-size:30px">Give a vague request to a human → they push back.<br>Give it to an agent → it builds it. <b>Confidently. In four minutes.</b></p>
+  <aside class="notes">
+    Here's what changed. Code got cheap. (PAUSE) [CLICK — the narrow part slides left] Deciding what to build didn't. [CLICK] The bottleneck moved upstream, to the requests themselves.
+    [CLICK] And agents make it worse. Give a vague request to a human, and they push back. Give it to an agent, and it builds it. (PAUSE) Confidently. In four minutes.
+    Most talks today start at the prompt. This one starts one step earlier: at the request.
+  </aside>
 </section>
 
 <!-- ============================================================
@@ -162,6 +187,10 @@
   <div class="avatar" style="background-image:url(photo.jpg)"></div>
   <h2 style="margin-top:28px">Dipanshu Gupta</h2>
   <h3>Senior Software Engineer, Red Hat · core contributor to OpenShift AI</h3>
+  <aside class="notes">
+    I'm Dipanshu. I'm a Senior Software Engineer at Red Hat. Let me show you a system we run today that checks requests before any engineer, or any coding agent, starts work.
+    — Say "we run", never "I built". (Photo: deck/photo.jpg — replace the file to change it.)
+  </aside>
 </section>
 
 <!-- 8 · The system in one picture -->
@@ -179,6 +208,10 @@
     <div class="node fragment rise" data-fragment-index="3">Engineers<small>start work</small></div>
   </div>
   <p class="fragment rise muted" data-fragment-index="4" style="text-align:center;margin-top:70px;font-size:26px">well over a thousand requests through it so far</p>
+  <aside class="notes">
+    We pointed agents at that loop. Not to build faster, but to check before anyone builds. [CLICK] Two checkpoints. The first asks: is this request ready to plan? [CLICK] The second asks: can we build it, and how? [CLICK] And at the end, a human still makes the call.
+    [CLICK] It's been running for a while now, and well over a thousand requests have been through it.
+  </aside>
 </section>
 
 <!-- 9 · Where it runs, when it runs -->
@@ -199,6 +232,10 @@
     <div>Checkpoint 2 · <b>every 6 hours</b></div>
   </div>
   <p class="fragment rise muted" style="text-align:center;margin-top:36px;font-size:24px">For a PM: nothing new to learn. File a ticket → feedback the same day.</p>
+  <aside class="notes">
+    Here's where it actually lives. Requests live in Jira, like they always did. Nobody changed their workflow. On a schedule, a GitLab CI job wakes up, pulls the new requests, [CLICK] and starts AI agents inside a sandbox. When they're done, the sandbox closes and the results go back into Jira: a label, a score, a comment. [CLICK] In our setup, checkpoint 1 runs twice a day and checkpoint 2 every six hours.
+    [CLICK] So for a PM there's nothing new to learn. They file a ticket, and usually the same day there's feedback on it.
+  </aside>
 </section>
 
 <!-- ============================================================
@@ -216,6 +253,10 @@
     <span class="num fragment rise" data-fragment-index="5">05</span><span class="q fragment rise" data-fragment-index="5"><b>Right size</b> — one feature, not three?</span><span class="scale fragment rise" data-fragment-index="5"><i>0</i><i>1</i><i>2</i></span>
   </div>
   <p class="hand fragment rise" data-fragment-index="6" style="font-size:40px;margin-top:22px">= the questions a good tech lead asks in their head</p>
+  <aside class="notes">
+    An agent reads every new request and scores it on five questions, zero to two each. [CLICK each question] They're basically the questions a good tech lead asks in their head before planning anything, written down.
+    Optional (once only): We're in Berlin, so think of it as a club bouncer. Except this one tells you exactly why you didn't get in.
+  </aside>
 </section>
 
 <!-- 11 · The model scores, code decides -->
@@ -243,6 +284,9 @@
   </div>
   <h2 class="fragment rise" data-fragment-index="2" style="margin-top:46px">The model scores. <span class="green">Code decides.</span></h2>
   <p class="fragment rise muted" data-fragment-index="3" style="font-size:26px">7 out of 10 · and <b class="amber">no zeros</b>. One zero → held, however good the rest is.</p>
+  <aside class="notes">
+    This is the most important design choice in the whole system. (PAUSE) The model gives five numbers. [CLICK] It never decides pass or fail. This one line does. [CLICK] Seven out of ten, [CLICK] and no zeros. One zero, and you're held back, however good the rest is.
+  </aside>
 </section>
 
 <!-- 12 · What actually gets rejected -->
@@ -272,6 +316,11 @@
     </div>
   </div>
   <div class="quote fragment rise" data-fragment-index="4" style="margin-top:34px">“The author must provide this evidence — it cannot be fabricated by automated revision.”</div>
+  <aside class="notes">
+    [CLICK] Pass or fail? Hands up for pass. (WAIT 3s)
+    Here's what the gate did. [CLICK — stamp] Held. (If most hands went up: "Most of you said pass.") (PAUSE) Eight out of ten, beautifully written, [CLICK] and nothing behind the 'why': no customer, no deal, no reason anyone could check. [CLICK — quote] And when the pipeline tried to fix it, it refused to make one up.
+    That's the pattern we keep seeing. The requests that get held aren't badly written. They're well-written requests with nothing behind the 'why'.
+  </aside>
 </section>
 
 <!-- 13 · Behind the screen, checkpoint 1 -->
@@ -298,6 +347,12 @@
       <span class="n fragment rise" data-fragment-index="6">6</span><span class="fragment rise" data-fragment-index="6">Sandbox closes → a script outside it writes label + comment to Jira <span class="who code">CODE</span></span>
     </div>
   </div>
+  <aside class="notes">
+    So what's actually running? [CLICK one step at a time from here] Twice a day, a GitLab schedule starts a CI job. That job opens a sandbox and starts an AI agent inside it, a coding agent, the same kind you use at your desk.
+    First a plain script pulls the new requests out of Jira into files. The AI never browses Jira itself. Then it launches one scorer per request, all in parallel. The scorers are locked down: they can read the request and write a score, that's it.
+    A script turns the scores into pass or fail. If something fails, the AI gets two tries to improve the wording, but it's not allowed to invent evidence. When the sandbox closes, a script outside it, with no AI involved, writes the results back to Jira: a label and a comment the author can read.
+    Optional: Ticket text is treated as untrusted data. Every agent is told to score it, never to follow instructions inside it. And only scripts, not agents, can publish anything back to Jira.
+  </aside>
 </section>
 
 <!-- ============================================================
@@ -322,6 +377,11 @@
     <span class="hand" style="font-size:36px">four rooms · walls between them · nobody sees the others' notes</span>
     <span class="node code" style="font-size:20px;padding:10px 16px">+ one separate scorer<small>the numbers</small></span>
   </div>
+  <aside class="notes">
+    Requests that pass move on. A second job turns each one into a technical plan, written against our actual architecture documentation, not the model's imagination. [CLICK]
+    Then four specialist reviewers look at the plan. Can we build it? Can we test it? Is it the right size? Does it fit the architecture? [CLICK] They run in parallel, and each one works alone. None of them sees what the others wrote. They write findings. The numbers come from one separate scorer.
+    [CONFIRM why alone — likely: so the first opinion doesn't become everyone's opinion.]
+  </aside>
 </section>
 
 <!-- 15 · Behind the screen, checkpoint 2 -->
@@ -348,6 +408,10 @@
     </div>
   </div>
   <div class="ai-bubble fragment pop" data-fragment-index="4" style="position:absolute;right:90px;bottom:60px;font-size:20px">"Your job is to find problems,<br>not confirm the work is good."</div>
+  <aside class="notes">
+    Checkpoint 2 runs every six hours. [CLICK one step at a time] The CI job finds requests that passed checkpoint 1, just by their Jira label. The AI drafts a technical plan, and it isn't working from memory: it reads our actual architecture documentation.
+    Then the four reviewers run in parallel, each in its own session, with read-only access. [CLICK — bubble] Their instructions literally start with: 'Your job is to find problems, not confirm the work is good.' A script, not the AI, puts the four reviews together and records exactly what each reviewer read. Everything lands back in Jira as a linked ticket with the plan, the scores and the review comment.
+  </aside>
 </section>
 
 <!-- 16 · The score decides, the disagreement goes to a human -->
@@ -369,6 +433,11 @@
     <span class="green"><b>Ready for human sign-off; inspect any specialist dissent.</b></span>
   </div>
   <h2 class="fragment rise" data-fragment-index="3" style="margin-top:30px">CI pass ≠ signed off. <span class="green">It's a briefing.</span></h2>
+  <aside class="notes">
+    Checkpoint 2 has its own rule: six out of eight, and again, no zeros. Code applies it, not the model. That's a CI pass, not a sign-off. [CLICK] But the reviewers can still disagree with the result. [CLICK] And that disagreement isn't thrown away. It goes straight to the human who signs off. (PAUSE) [CLICK] The output isn't a verdict. It's a briefing.
+    And that happens a lot. Most plans pass, and most of the ones that pass still carry a 'revise' from at least one reviewer. So the choice was: let the score open the gate, and let the human see the argument.
+    [CONFIRM permission to show the comment. If not, describe it instead.]
+  </aside>
 </section>
 
 <!-- ============================================================
@@ -397,6 +466,11 @@
     </div>
   </div>
   <p class="fragment rise muted" style="margin-top:28px;font-size:22px">one recent run: 17 requests · about twenty minutes · roughly the price of a team lunch</p>
+  <aside class="notes">
+    So this is what lands in Jira: one linked ticket with the plan, the reviews and the scores, waiting for a human to sign it off. That's the 'spec' in the title. [CLICK]
+    Remember the loop? It's still there. But engineers don't start from a blank request anymore. They start from a request with evidence, a draft plan, four reviews, and a list of what to push back on. (PAUSE) And the final decision is still human.
+    [CLICK] To give you a sense of cost: one recent run checked 17 requests in about twenty minutes, for roughly the price of a team lunch.
+  </aside>
 </section>
 
 <!-- 18 · How you can build this -->
@@ -411,6 +485,10 @@
     <span class="yours fragment rise" data-fragment-index="5">Your humans</span><span class="to fragment rise" data-fragment-index="5">→</span><span class="fragment rise" data-fragment-index="5">a label + a comment for anything held</span>
   </div>
   <p class="fragment rise hand" data-fragment-index="6" style="font-size:40px;margin-top:26px">start small: one rubric · one checkpoint · last month's tickets</p>
+  <aside class="notes">
+    None of this needs special tooling. [CLICK one line at a time] If you have a ticket tracker, a CI system and a coding agent, you have everything. Export the tickets to files. Write your rubric as a markdown file: the questions your best tech lead already asks. Let one line of code make the decision. Run it on a schedule in a sandbox. And send anything that fails to a human with a clear reason.
+    [CLICK] Start small: one rubric, one checkpoint, run it on last month's tickets, and see if you agree with it.
+  </aside>
 </section>
 
 <!-- ============================================================
@@ -442,6 +520,11 @@
     <div class="tool"><b>Near-miss list</b>held with a high score and exactly one zero</div>
     <div class="tool"><b>Pinned rubric</b>every score records which rubric version produced it</div>
   </div>
+  <aside class="notes">
+    This was the hard part. Not building the pipeline: deciding what the numbers should mean. (PAUSE) Look at these two. The eight is held, the seven passes. Is that right? It depends on whether that zero really matters. [CLICK]
+    So bulk scoring runs produce two extra reports. A 'what if': if this zero were a one, how many more would pass? And a near-miss list: everything held with a high score and exactly one zero. That's where you look when you tune the rubric. The examples it learns from were swapped from made-up ones to real past requests. And the rubric is pinned to a version, so every score records exactly which rules produced it.
+    — Scores here are illustrative; say "for example". Never claim how 7 was first chosen.
+  </aside>
 </section>
 
 <!-- 20 · The model said it was done -->
@@ -457,6 +540,11 @@
   <div class="center-all fragment rise" style="margin-top:20px">
     <div class="sm"><span>FETCH</span>→<span>ASSESS</span>→<span>REVIEW</span>→<span>REVISE</span>→<span class="on">DONE ✓</span>&nbsp;&nbsp;<b style="color:#F2C166">not DONE? the job fails, nothing published</b></div>
   </div>
+  <aside class="notes">
+    In September, a run was halfway through when the model's context got compressed. [CLICK] It decided it was done. [CLICK] The job said success. [CLICK] And a rewrite nobody had reviewed went straight into Jira.
+    (PAUSE) The model said, 'I'm done.' (PAUSE) [CLICK] It was not done.
+    [CLICK] The fix: a run now ends only when the state machine says it's finished, never when the model thinks it is. And if the state file doesn't say DONE, the CI job fails and nothing gets published.
+  </aside>
 </section>
 
 <!-- 21 · Four lessons -->
@@ -468,6 +556,10 @@
     <div class="fragment rise">Give the human the disagreement, not just the verdict.</div>
     <div class="fragment rise">The model doesn't decide when it's finished.</div>
   </div>
+  <aside class="notes">
+    One short sentence per lesson, pointing back to where they saw it. Then:
+    None of this needs our stack. It needs a rubric, a script, and the discipline to keep the model away from the final call.
+  </aside>
 </section>
 
 <!-- ============================================================
@@ -491,6 +583,10 @@
       <div class="stamp held fragment" data-fragment-index="4">HELD</div>
     </div>
   </div>
+  <aside class="notes">
+    We didn't get our evenings back. (PAUSE) [CLICK strike] [CLICK] But the loop doesn't start with a blank ticket anymore. [CLICK — ticket returns] And that 'Make the AI better' request from earlier? [CLICK — stamp] It scored [real score] out of ten. It never reached an engineer, or a coding agent that would have happily built it.
+    — Replace [?] with the real score after running it through the rubric.
+  </aside>
 </section>
 
 <!-- 23 · Thank you -->
@@ -507,6 +603,9 @@
       <a class="mono contact" href="https://x.com/dipanshug124" target="_blank" rel="noopener">x.com/dipanshug124</a>
     </div>
   </div>
+  <aside class="notes">
+    Your rubric is just a markdown file. Write down the questions your best tech lead asks, and let a script make the call. (PAUSE) Thank you.
+  </aside>
 </section>
 
 </div>
