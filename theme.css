@@ -458,3 +458,36 @@ a.contact:hover { color: var(--pass); }
 
 /* show real operators (>=, ->) not font ligatures — the audience reads Python */
 .code-block, .mono, code, .sm { font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; }
+
+/* ==========================================================================
+   v3: generic tool names, score labels, bigger loop on 17
+   ========================================================================== */
+/* slide 9: generic box names with real examples underneath */
+.node.tool { letter-spacing: .02em; }
+.node.tool em, .ci-box em.eg { display: block; font-style: normal; font-family: var(--mono); font-size: 15px; font-weight: 400; color: var(--ink-2); margin-top: 8px; letter-spacing: 0; }
+.ci-box em.eg { text-align: center; margin-top: 12px; }
+
+/* slide 10: what 0 / 1 / 2 mean */
+.scale-head { display: flex; gap: 8px; }
+.scale-head i { width: 54px; font-style: normal; font-family: var(--mono); font-size: 14px; font-weight: 700; color: var(--ink-2); text-align: center; text-transform: uppercase; letter-spacing: .02em; }
+.q5 .scale-head i { width: 54px; }
+
+/* slide 11: label the input and the output */
+.legend .cap { font-family: var(--mono); font-size: 17px; color: var(--ink-2); margin-left: 18px; }
+.scores .sum { display: flex; align-items: baseline; gap: 4px; font-family: var(--mono); font-weight: 800; font-size: 40px; color: var(--ai); margin-left: 10px; }
+.scores .sum small { font-size: 20px; font-weight: 600; }
+.verdict-stage.v2 .out { font-family: var(--mono); font-size: 24px; color: var(--ink-2); margin-top: 14px; }
+.verdict-stage.v2 .out b { color: var(--pass); }
+
+/* slide 17: bigger loop, slightly narrower ticket */
+.spec.spec17 { width: 600px; }
+.loop-wrap.loop17 { width: 640px; height: 540px; margin: 0; }
+.loop-wrap.loop17 .loop-ring { inset: 70px 120px; }
+.loop-wrap.loop17 .loop-step { font-size: 21px; padding: 12px 18px; }
+.loop-wrap.loop17 .loop-step.you { text-align: center; line-height: 1.15; padding: 12px 16px; }
+.node.tool { width: 270px; white-space: nowrap; }
+.node.tool em { white-space: normal; }
+/* slide 10: wider scale so the labels fit */
+.q5 { grid-template-columns: 70px 1fr 268px; }
+.q5 .scale i, .q5 .scale-head i { width: 80px; }
+.q5 .scale-head i { font-size: 15px; }

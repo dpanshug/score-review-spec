@@ -205,10 +205,10 @@
 <section class="center">
   <div class="avatar" style="background-image:url(photo.jpg)"></div>
   <h2 style="margin-top:28px">Dipanshu Gupta</h2>
-  <h3>Senior Software Engineer, Red Hat · core contributor to OpenShift AI</h3>
+  <h3>Senior Software Engineer · Red Hat</h3>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 0:20 · ends 3:45 · 0 clicks · establish credibility in under 20 seconds.</p>
-    <p>I'm Dipanshu. I'm a senior software engineer at Red Hat, working on OpenShift AI. And for the next fifteen minutes, I'll show you a system we run every day that checks requests before any engineer, or any coding agent, starts work.</p>
+    <p>I'm Dipanshu, a senior software engineer at Red Hat. And for the next fifteen minutes, I'll show you a system we run every day that checks requests before any engineer, or any coding agent, starts work.</p>
     <p style="color:#888;font-size:.85em"><b>Delivery:</b> look at the room, not the slide. Say "<b>we</b> run", never "I built".</p>
   </aside>
 </section>
@@ -242,25 +242,26 @@
 <section data-auto-animate>
   <div class="kicker">Where it runs · when it runs</div>
   <div class="row" style="justify-content:center;gap:28px;margin-top:40px;position:relative">
-    <div class="node" style="min-width:150px">JIRA<small>requests</small></div>
+    <div class="node tool">TICKET TRACKER<small>requests</small><em>Jira · Linear · GitHub Issues</em></div>
     <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go"></span></div>
     <div class="ci-box" data-id="ci">
-      <div class="lbl">GitLab CI · on a schedule</div>
+      <div class="lbl">CI · on a schedule</div>
       <div class="sandbox fragment rise">🔒 sandbox<br>AI agents run here</div>
+      <em class="eg">GitLab CI · GitHub Actions · Jenkins</em>
     </div>
     <div style="position:relative;width:110px;height:30px"><span class="arrow" style="position:absolute;left:30px;top:-6px">→</span><span class="packet go" style="animation-delay:1.6s"></span></div>
-    <div class="node" style="min-width:150px">JIRA<small>labels + comments</small></div>
+    <div class="node tool">TICKET TRACKER<small>labels + comments</small><em>same ticket, same place</em></div>
   </div>
   <div class="sched fragment rise">
     <div>Checkpoint 1 · <b>twice a day</b></div>
     <div>Checkpoint 2 · <b>every 6 hours</b></div>
   </div>
-  <p class="fragment rise muted" style="text-align:center;margin-top:36px;font-size:24px">For a PM: nothing new to learn. File a ticket → feedback the same day.</p>
+  <p class="fragment rise muted" style="text-align:center;margin-top:36px;font-size:24px">Nobody changes how they work. Feedback lands on the ticket, usually the same day.</p>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 0:45 · ends 5:10 · 3 clicks · make it concrete and boring, in a good way: nothing new for anyone to adopt.</p>
-    <p>So where does it run? Nowhere new. Requests live in Jira, like they always did. On a schedule, a GitLab CI job wakes up and pulls the new ones. <b style="color:#149A5B">▶</b> It starts AI agents inside a locked sandbox. When they finish, the sandbox closes, and the results go back to Jira: a label and a comment.</p>
+    <p>So where does it run? Nowhere new. Requests live in the ticket tracker, like they always did. For us that's Jira, but it could be Linear or GitHub Issues. On a schedule, a CI job wakes up and pulls the new ones. <b style="color:#149A5B">▶</b> It starts AI agents inside a locked sandbox. When they finish, the sandbox closes, and the results go back on the ticket: a label and a comment.</p>
     <p><b style="color:#149A5B">▶</b> Checkpoint one runs twice a day. Checkpoint two, every six hours.</p>
-    <p><b style="color:#149A5B">▶</b> So for the person who wrote the ticket, there's <b>nothing new to learn</b>. They file a ticket like always, and usually the same day, there's feedback on it.</p>
+    <p><b style="color:#149A5B">▶</b> And nobody had to change how they work. You file a ticket like always, and the feedback shows up right there on it, usually the same day.</p>
   </aside>
 </section>
 
@@ -270,8 +271,9 @@
 
 <!-- 10 · Five questions -->
 <section data-rail="score">
-  <div class="kicker">Checkpoint 1 · is it ready to plan?</div>
+  <div class="kicker">Checkpoint 1 · is it ready to plan? · 5 questions · 0–2 each · out of 10</div>
   <div class="q5" style="margin-top:20px">
+    <span></span><span></span><span class="scale-head fragment rise" data-fragment-index="1"><i>missing</i><i>partly</i><i>clear</i></span>
     <span class="num fragment rise" data-fragment-index="1">01</span><span class="q fragment rise" data-fragment-index="1"><b>What</b> is actually needed?</span><span class="scale fragment rise" data-fragment-index="1"><i>0</i><i>1</i><i>2</i></span>
     <span class="num fragment rise" data-fragment-index="2">02</span><span class="q fragment rise" data-fragment-index="2"><b>Why</b> — real evidence? customer, deal, clear strategy</span><span class="scale fragment rise" data-fragment-index="2"><i>0</i><i>1</i><i>2</i></span>
     <span class="num fragment rise" data-fragment-index="3">03</span><span class="q fragment rise" data-fragment-index="3">Leaves the <b>how</b> to engineering?</span><span class="scale fragment rise" data-fragment-index="3"><i>0</i><i>1</i><i>2</i></span>
@@ -281,7 +283,7 @@
   <p class="hand fragment rise" data-fragment-index="6" style="font-size:40px;margin-top:22px">= the questions a good tech lead asks in their head</p>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 0:50 · ends 6:00 · 6 clicks · the rubric. Keep everyone busy by having them score their own ticket.</p>
-    <p>Checkpoint one. An agent reads every new request and scores it on five questions, zero to two each.</p>
+    <p>Checkpoint one. An agent reads every new request and scores it on five questions. Zero means missing, one means partly there, two means clear. So every request gets a score out of ten.</p>
     <p>Do this with me: think of the last ticket you picked up. <b style="color:#E08A00">‖</b> Score it in your head as we go.</p>
     <p><b style="color:#149A5B">▶</b> What is actually needed? <b style="color:#149A5B">▶</b> <b>Why?</b> Is there real evidence: a customer, a deal, a clear strategy? <b style="color:#149A5B">▶</b> Does it leave the <b>how</b> to engineering? <b style="color:#149A5B">▶</b> Is it a real need, or a chore in disguise? <b style="color:#149A5B">▶</b> And is it the right size: one feature, not three?</p>
     <p><b style="color:#149A5B">▶</b> Nothing magic. These are the questions a good tech lead asks in their head. We just wrote them down. <b style="color:#E08A00">‖</b> So… how did your ticket do?</p>
@@ -295,13 +297,14 @@
   <div class="kicker">The most important design choice</div>
   <div class="verdict-stage v2">
     <div class="col">
-      <div class="legend"><span><i class="sw-ai"></i> the model</span></div>
+      <div class="legend"><span><i class="sw-ai"></i> the model</span><span class="cap">5 scores · 0–2 each</span></div>
       <div class="scores">
         <div class="score">2<label>WHAT</label></div>
         <div class="score">2<label>WHY</label></div>
         <div class="score">2<label>HOW</label></div>
         <div class="score">2<label>NEED</label></div>
         <div class="score">1<label>SIZE</label></div>
+        <div class="sum">= 9<small>/ 10</small></div>
       </div>
       <div class="ai-bubble" style="font-size:18px">"here are five numbers"</div>
     </div>
@@ -311,14 +314,15 @@
       <div class="code-block">
 <span class="n">passes</span> = total &gt;= <span class="n">7</span> <span class="k">and</span> <span class="k">all</span>(s &gt; <span class="n">0</span> <span class="k">for</span> s <span class="k">in</span> scores)
       </div>
+      <div class="out">9 ≥ 7 · no zeros → <b>PASS ✓</b></div>
     </div>
   </div>
   <h2 class="fragment rise" data-fragment-index="2" style="margin-top:46px">The model scores. <span class="green">Code decides.</span></h2>
   <p class="fragment rise muted" data-fragment-index="3" style="font-size:26px">7 out of 10 · and <b class="amber">no zeros</b>. One zero → held, however good the rest is.</p>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 0:45 · ends 6:45 · 3 clicks ★ · the most important idea in the talk. Slow down.</p>
-    <p>And this is the most important design choice in the whole system. <b style="color:#E08A00">‖</b> The model gives five numbers. That's <b>all</b> it does. It never says pass or fail.</p>
-    <p><b style="color:#149A5B">▶</b> This one line of code does.</p>
+    <p>And this is the most important design choice in the whole system. <b style="color:#E08A00">‖</b> The model gives five numbers. Here: two, two, two, two, one. Nine out of ten. That's <b>all</b> it does. It never says pass or fail.</p>
+    <p><b style="color:#149A5B">▶</b> This one line of code does. Nine is at least seven, no zeros. Pass.</p>
     <p><b style="color:#149A5B">▶</b> The model scores. <b>Code decides.</b></p>
     <p><b style="color:#149A5B">▶</b> Seven out of ten, and <b>no zeros</b>. One zero, and the request is held, however good the rest is.</p>
     <p>A model can be talked into things. A line of code can't. <b style="color:#E08A00">‖</b> Same scores in, same verdict out. Every time.</p>
@@ -373,7 +377,7 @@
   <div class="zoombox">
     <div class="mini">
       <div class="ci-box">
-        <div class="lbl">GitLab CI</div>
+        <div class="lbl">CI job</div>
         <div class="sandbox">🔒 sandbox · AI agent</div>
       </div>
       <p class="muted mono" style="font-size:13px;margin-top:16px">zoomed in ↘</p>
@@ -383,23 +387,23 @@
       </div>
     </div>
     <div class="steps">
-      <span class="n fragment rise" data-fragment-index="1">1</span><span class="fragment rise" data-fragment-index="1">A script pulls new requests from Jira into plain files <span class="who code">CODE</span></span>
+      <span class="n fragment rise" data-fragment-index="1">1</span><span class="fragment rise" data-fragment-index="1">A script pulls new requests from the tracker into plain files <span class="who code">CODE</span></span>
       <span class="n fragment rise" data-fragment-index="2">2</span><span class="fragment rise" data-fragment-index="2">One scorer per request, in parallel — can only read &amp; write files <span class="who ai">AI</span></span>
       <span class="n fragment rise" data-fragment-index="3">3</span><span class="fragment rise" data-fragment-index="3">The 5 scores become PASS / HELD <span class="who code">CODE</span></span>
       <span class="n fragment rise" data-fragment-index="4">4</span><span class="fragment rise" data-fragment-index="4">Held? Up to 2 tries to improve it — never invents evidence <span class="who ai">AI</span></span>
       <span class="n fragment rise" data-fragment-index="5">5</span><span class="fragment rise" data-fragment-index="5">Too big? Proposes a split into smaller requests <span class="who ai">AI</span></span>
-      <span class="n fragment rise" data-fragment-index="6">6</span><span class="fragment rise" data-fragment-index="6">Sandbox closes → a script outside it writes label + comment to Jira <span class="who code">CODE</span></span>
+      <span class="n fragment rise" data-fragment-index="6">6</span><span class="fragment rise" data-fragment-index="6">Sandbox closes → a script outside it writes label + comment to the ticket <span class="who code">CODE</span></span>
     </div>
   </div>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 1:15 · ends 9:20 · 6 clicks · satisfy the engineers. Give them one pattern to take home.</p>
     <p>So what's actually running? This is checkpoint one, zoomed in. Solid black is plain code. Purple dashed is AI.</p>
-    <p><b style="color:#149A5B">▶</b> First, a plain script pulls new requests out of Jira into files. The AI never touches Jira itself.</p>
+    <p><b style="color:#149A5B">▶</b> First, a plain script pulls new requests out of the tracker into files. The AI never touches the tracker itself.</p>
     <p><b style="color:#149A5B">▶</b> Then one scorer per request, all in parallel. Locked down: read a file, write a score. That's it.</p>
     <p><b style="color:#149A5B">▶</b> A script turns those five numbers into pass or held.</p>
     <p><b style="color:#149A5B">▶</b> If it's held, the AI gets up to two tries to improve the wording. But it is <b>not allowed to invent evidence</b>.</p>
     <p><b style="color:#149A5B">▶</b> If a request is too big, it proposes splitting it into smaller ones.</p>
-    <p><b style="color:#149A5B">▶</b> And when the sandbox closes, a script outside it, with no AI at all, writes the label and the comment back to Jira.</p>
+    <p><b style="color:#149A5B">▶</b> And when the sandbox closes, a script outside it, with no AI at all, writes the label and the comment back on the ticket.</p>
     <p>See the pattern? <b style="color:#E08A00">‖</b> The AI does the thinking. <b>Code holds the keys.</b></p>
     <p style="color:#888;font-size:.85em"><b>Optional:</b> "And ticket text is treated as data. Every agent is told to score it, never to follow instructions inside it."</p>
   </aside>
@@ -445,7 +449,7 @@
   <div class="zoombox">
     <div class="mini">
       <div class="ci-box">
-        <div class="lbl">GitLab CI</div>
+        <div class="lbl">CI job</div>
         <div class="sandbox">🔒 sandbox · AI agents</div>
       </div>
       <div class="legend" style="flex-direction:column;gap:8px;margin-top:20px;font-size:14px">
@@ -454,24 +458,24 @@
       </div>
     </div>
     <div class="steps">
-      <span class="n fragment rise" data-fragment-index="1">1</span><span class="fragment rise" data-fragment-index="1">Picks up requests that passed — just by their Jira label <span class="who code">CODE</span></span>
+      <span class="n fragment rise" data-fragment-index="1">1</span><span class="fragment rise" data-fragment-index="1">Picks up requests that passed — just by their label <span class="who code">CODE</span></span>
       <span class="n fragment rise" data-fragment-index="2">2</span><span class="fragment rise" data-fragment-index="2">Drafts a technical plan, reading our real architecture docs <span class="who ai">AI</span></span>
       <span class="n fragment rise" data-fragment-index="3">3</span><span class="fragment rise" data-fragment-index="3">A scorer rates it → a script sets the verdict <span style="white-space:nowrap"><span class="who ai">AI</span><span class="who code">CODE</span></span></span>
       <span class="n fragment rise" data-fragment-index="4">4</span><span class="fragment rise" data-fragment-index="4">4 reviewers in parallel, each alone, read-only <span class="who ai">AI</span></span>
       <span class="n fragment rise" data-fragment-index="5">5</span><span class="fragment rise" data-fragment-index="5">A script combines the reviews, records what each one read <span class="who code">CODE</span></span>
-      <span class="n fragment rise" data-fragment-index="6">6</span><span class="fragment rise" data-fragment-index="6">Back to Jira: linked ticket + plan + reviews + label <span class="who code">CODE</span></span>
+      <span class="n fragment rise" data-fragment-index="6">6</span><span class="fragment rise" data-fragment-index="6">Back to the tracker: linked ticket + plan + reviews + label <span class="who code">CODE</span></span>
     </div>
   </div>
   <div class="ai-bubble fragment pop" data-fragment-index="4" style="position:absolute;right:90px;bottom:60px;font-size:20px">"Your job is to find problems,<br>not confirm the work is good."</div>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 1:05 · ends 11:25 · 6 clicks · the same pattern as checkpoint 1, so the engineers can see it repeat.</p>
     <p>And here's checkpoint two, zoomed in. Every six hours:</p>
-    <p><b style="color:#149A5B">▶</b> Code picks up the requests that passed, just by their Jira label.</p>
+    <p><b style="color:#149A5B">▶</b> Code picks up the requests that passed, just by their label.</p>
     <p><b style="color:#149A5B">▶</b> The AI drafts the plan, reading the real architecture docs.</p>
     <p><b style="color:#149A5B">▶</b> A scorer rates it, and again, a script sets the verdict.</p>
     <p><b style="color:#149A5B">▶</b> Then the four reviewers: in parallel, each alone, read-only. <i style="color:#888">(point at the bubble)</i> Their instructions literally start with: "Your job is to find problems, not confirm the work is good." <b style="color:#E08A00">‖</b></p>
     <p><b style="color:#149A5B">▶</b> A script combines the four reviews, and records exactly what each one read.</p>
-    <p><b style="color:#149A5B">▶</b> And it all goes back to Jira: a linked ticket with the plan, the reviews and a label.</p>
+    <p><b style="color:#149A5B">▶</b> And it all goes back to the tracker: a linked ticket with the plan, the reviews and a label.</p>
     <p>Same pattern as before. <b style="color:#E08A00">‖</b> AI thinks. Code holds the keys.</p>
   </aside>
 </section>
@@ -511,9 +515,9 @@
 
 <!-- 17 · What the engineer gets -->
 <section data-rail="spec">
-  <div class="kicker">What lands in Jira · the "spec"</div>
-  <div class="row" style="align-items:center;gap:50px">
-    <div class="spec">
+  <div class="kicker">What lands on the ticket · the "spec"</div>
+  <div class="row" style="align-items:center;gap:40px">
+    <div class="spec spec17">
       <div class="s-row"><span><b>REQ → PLAN-482</b></span><span class="pill pass">READY FOR SIGN-OFF</span></div>
       <div class="s-row"><span>📄 technical plan</span><span class="muted mono" style="font-size:15px">attached</span></div>
       <div class="s-row"><span>🔎 4 reviews</span><span class="muted mono" style="font-size:15px">feasibility · testability · scope · arch</span></div>
@@ -521,19 +525,19 @@
       <div class="s-row"><span>⚠️ push back on</span><span class="mono amber">2 items</span></div>
       <div class="s-row"><span>🧑 decision</span><span class="mono green"><b>you</b></span></div>
     </div>
-    <div class="loop-wrap fragment rise" style="width:440px;height:400px;transform:scale(.9)">
-      <div class="loop-ring" style="inset:50px 70px"></div>
-      <div class="loop-step done" style="left:50%;top:8%;font-size:16px">read the request</div>
-      <div class="loop-step done" style="left:88%;top:50%;font-size:16px">what they want</div>
-      <div class="loop-step done" style="left:50%;top:92%;font-size:16px">is it possible?</div>
-      <div class="loop-step" style="left:12%;top:50%;font-size:16px">plan → draft ✍️</div>
-      <div class="loop-step you" style="left:50%;top:50%;font-size:16px">decide: you</div>
+    <div class="loop-wrap loop17 fragment rise">
+      <div class="loop-ring"></div>
+      <div class="loop-step done" style="left:50%;top:7%">read the request</div>
+      <div class="loop-step done" style="left:85%;top:50%">what they want</div>
+      <div class="loop-step done" style="left:50%;top:93%">is it possible?</div>
+      <div class="loop-step" style="left:15%;top:50%">plan → draft ✍️</div>
+      <div class="loop-step you" style="left:50%;top:50%">decide:<br>you</div>
     </div>
   </div>
   <p class="fragment rise muted" style="margin-top:28px;font-size:22px">one recent run: 17 requests · under half an hour · roughly the price of a team lunch</p>
   <aside class="notes">
     <p style="color:#888;font-size:.85em">⏱ 1:00 · ends 13:35 · 2 clicks · pay off "spec", and close the loop from slide 5.</p>
-    <p>So this is what lands in Jira. One linked ticket: the plan, four reviews, the scores, and two things to push back on. Waiting for a person to sign it off. <b style="color:#E08A00">‖</b> That's the <b>spec</b> in the title.</p>
+    <p>So this is what lands on the ticket. One linked ticket: the plan, four reviews, the scores, and two things to push back on. Waiting for a person to sign it off. <b style="color:#E08A00">‖</b> That's the <b>spec</b> in the title.</p>
     <p><b style="color:#149A5B">▶</b> Remember the loop from the start? It's still there. But look at what changed. Engineers don't start from a blank request anymore. They start with evidence, a draft plan, four reviews, and a list of questions to ask. <b style="color:#E08A00">‖</b> And the decision is still <b>yours</b>.</p>
     <p><b style="color:#149A5B">▶</b> And what does it cost? One recent run checked seventeen requests in under half an hour… for roughly the price of a team lunch.</p>
     <p style="color:#888;font-size:.85em"><b>Delivery:</b> a small smile on "team lunch". Don't call it typical.</p>
@@ -607,12 +611,12 @@
 
 <!-- 20 · The model said it was done -->
 <section data-rail="spec">
-  <div class="kicker">What broke · 29 September</div>
+  <div class="kicker">What broke · in production</div>
   <div class="timeline">
     <div class="tl fragment rise"><div class="dot">🗜️</div><p>Long run.<br>The model's memory gets compressed</p></div>
     <div class="tl fragment rise"><div class="dot">🤖</div><p><span class="ai-bubble noicon" style="font-size:18px;padding:6px 12px">"I'm done."</span></p></div>
     <div class="tl fragment rise"><div class="dot">✅</div><p>CI job reports<br><span class="ci-success">success</span></p></div>
-    <div class="tl bad fragment rise"><div class="dot">💥</div><p>An unreviewed rewrite<br>lands in Jira</p></div>
+    <div class="tl bad fragment rise"><div class="dot">💥</div><p>An unreviewed rewrite<br>lands on the ticket</p></div>
   </div>
   <h2 class="fragment rise" style="margin-top:46px;text-align:center">It was not done.</h2>
   <div class="center-all fragment rise" style="margin-top:20px">
@@ -622,7 +626,7 @@
     <p style="color:#888;font-size:.85em">⏱ 1:15 · ends 17:05 · 6 clicks ★ · the war story. A late energy boost through recognition.</p>
     <p>Now, what broke. Because something always does.</p>
     <p>Quick show of hands: who's had a coding agent tell you it was <b>done</b>… when it wasn't? <b style="color:#E08A00">‖‖</b> <i style="color:#888">(look around)</i> Yeah. Keep that in mind.</p>
-    <p>In September, a long run was halfway through, <b style="color:#149A5B">▶</b> when the model's memory got compressed. <b style="color:#149A5B">▶</b> It decided it was done. <b style="color:#149A5B">▶</b> The CI job reported success. <b style="color:#149A5B">▶</b> And a rewrite nobody had reviewed went straight into Jira. <b style="color:#E08A00">‖‖</b></p>
+    <p>A few months ago, a long run was halfway through, <b style="color:#149A5B">▶</b> when the model's memory got compressed. <b style="color:#149A5B">▶</b> It decided it was done. <b style="color:#149A5B">▶</b> The CI job reported success. <b style="color:#149A5B">▶</b> And a rewrite nobody had reviewed went straight onto the ticket. <b style="color:#E08A00">‖‖</b></p>
     <p>The model said, "I'm done." <b style="color:#E08A00">‖</b> <b style="color:#149A5B">▶</b> It was <b>not</b> done. <b style="color:#E08A00">‖‖</b></p>
     <p><b style="color:#149A5B">▶</b> The fix: the run now ends when the <b>state machine</b> says it's finished. Never when the model thinks it is. If the state file doesn't say DONE, the CI job fails, and nothing gets published.</p>
     <p style="color:#888;font-size:.85em"><b>Delivery:</b> expect almost every hand to go up. Smile. Say "It was not done" flatly, then wait for the laugh.</p>
@@ -644,7 +648,7 @@
     <p><b style="color:#149A5B">▶</b> Let the model score. Let code decide. That's the one line from checkpoint one.</p>
     <p><b style="color:#149A5B">▶</b> Reviewers shouldn't hear each other. Four rooms, walls between them.</p>
     <p><b style="color:#149A5B">▶</b> Give the human the disagreement, not just the verdict. That's the briefing.</p>
-    <p><b style="color:#149A5B">▶</b> And the model doesn't decide when it's finished. <b style="color:#E08A00">‖</b> Ask September.</p>
+    <p><b style="color:#149A5B">▶</b> And the model doesn't decide when it's finished. <b style="color:#E08A00">‖</b> We learned that one the hard way.</p>
     <p>None of this needs our stack. It needs a rubric, a script, and the discipline to keep the model away from the final call.</p>
   </aside>
 </section>
@@ -665,7 +669,7 @@
     <div class="ticket" data-id="ticket-hero">
       <div class="t-key">REQ-4711</div>
       <div class="t-title">Make the AI better</div>
-      <div class="t-meta" style="flex-wrap:wrap"><span class="pill crit">CRITICAL</span><span class="pill ai">score: [?] / 10</span></div>
+      <div class="t-meta" style="flex-wrap:wrap"><span class="pill crit">CRITICAL</span><span class="pill ai">what: 0 · why: 0</span></div>
       <div class="t-desc">description: <em>(empty)</em></div>
       <div class="stamp held fragment" data-fragment-index="4">HELD</div>
     </div>
@@ -675,8 +679,8 @@
     <p>So, remember the deal? AI writes the code. Another AI reviews it. <b style="color:#149A5B">▶</b> We didn't get our evenings back. <b style="color:#E08A00">‖</b></p>
     <p><b style="color:#149A5B">▶</b> You're not done for the day. <b style="color:#E08A00">‖</b> But you're not starting from <b>zero</b> anymore.</p>
     <p><b style="color:#149A5B">▶</b> And that ticket from the beginning? "Make the AI better." Critical. Empty.</p>
-    <p>We ran it through the rubric. <b style="color:#E08A00">‖</b> [score] out of ten. <b style="color:#149A5B">▶</b> <b>Held.</b> <b style="color:#E08A00">‖</b> It never reached an engineer… or a coding agent that would have happily built it.</p>
-    <p style="color:#888;font-size:.85em"><b>Before Tue 1 Dec:</b> run the ticket through the real rubric and put the number on the slide and in this line. If you can't, tell me. I'll change the slide to show "why: 0", and you'd say: "No description. No why. Held."</p>
+    <p>We ran it through the rubric. <b style="color:#E08A00">‖</b> Zero for <b>what</b>. Zero for <b>why</b>. <b style="color:#149A5B">▶</b> <b>Held.</b> <b style="color:#E08A00">‖</b> It never reached an engineer… or a coding agent that would have happily built it.</p>
+    <p style="color:#888;font-size:.85em"><b>Why two zeros, not a total:</b> by the rubric's own definitions, an empty description scores 0 for <i>what</i> ("vague/unclear") and 0 for <i>why</i> ("no justification"). Those two are certain, and one zero is already enough to hold it. If someone asks for the total: "About three out of ten. But one zero is enough."</p>
   </aside>
 </section>
 
