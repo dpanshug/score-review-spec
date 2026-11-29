@@ -491,3 +491,9 @@ a.contact:hover { color: var(--pass); }
 .q5 { grid-template-columns: 70px 1fr 268px; }
 .q5 .scale i, .q5 .scale-head i { width: 80px; }
 .q5 .scale-head i { font-size: 15px; }
+
+/* slide 16: the comment is a labelled mock-up */
+.jira-comment.mock { border-style: dashed; border-left: 6px solid var(--ink); }
+.jira-comment.mock .who { display: flex; align-items: center; gap: 14px; }
+.mock-tag { font-family: var(--mono); font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); border: 1.5px dashed var(--ink-2); border-radius: 6px; padding: 2px 8px; }
+.jira-comment.mock .mc-row { line-height: 1.6; }
